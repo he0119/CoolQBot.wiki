@@ -9,3 +9,5 @@
 发送 `/pcr 设置` 可以进行设置。
 
 #### 示例
+
+<https://yobot.win/#%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D>
